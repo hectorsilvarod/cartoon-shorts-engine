@@ -1,0 +1,8 @@
+{
+  "model_id": "eleven_multilingual_v2",
+  "narrator": { "voice_id": "YOUR_NARRATOR_VOICE_ID" },
+  "characters": {
+    "clara": { "voice_id": "YOUR_CLARA_VOICE_ID" },
+    "milo": { "voice_id": "YOUR_MILO_VOICE_ID" }
+  }
+}

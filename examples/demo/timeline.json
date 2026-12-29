@@ -1,0 +1,653 @@
+{
+ "generic": true,
+ "duration": 12.752,
+ "narration": 10.152,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "bg": "bakery_ext",
+   "time": "dusk",
+   "timeShift": [
+    0.2,
+    0.8
+   ],
+   "shot": "wide",
+   "rain": 0.8,
+   "titleCard": [
+    "THE LAST",
+    "UMBRELLA"
+   ],
+   "actors": [
+    {
+     "who": "clara",
+     "x": 400,
+     "y": 1380,
+     "scale": 1,
+     "pose": "stand",
+     "face": "worried",
+     "gaze": "right"
+    },
+    {
+     "who": "milo",
+     "x": 700,
+     "y": 1380,
+     "scale": 1,
+     "pose": "stand",
+     "face": "sad",
+     "gaze": "left"
+    }
+   ],
+   "narration": "Rain poured down on the little bakery.",
+   "w0": 0,
+   "w1": 6,
+   "start": 0.0,
+   "end": 2.392,
+   "speech": [
+    [
+     0.1,
+     0.425
+    ],
+    [
+     0.438,
+     0.713
+    ],
+    [
+     0.725,
+     0.95
+    ],
+    [
+     0.963,
+     1.038
+    ],
+    [
+     1.05,
+     1.137
+    ],
+    [
+     1.15,
+     1.363
+    ],
+    [
+     1.375,
+     1.863
+    ]
+   ],
+   "speechBy": {
+    "narrator": [
+     [
+      0.1,
+      1.863
+     ]
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "bg": "bakery_int",
+   "time": "warm",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "clara",
+     "x": 380,
+     "y": 1400,
+     "scale": 1,
+     "pose": "stand",
+     "face": "neutral",
+     "gaze": "right"
+    },
+    {
+     "who": "milo",
+     "x": 700,
+     "y": 1400,
+     "scale": 1,
+     "pose": "stand",
+     "face": "worried",
+     "gaze": "left"
+    }
+   ],
+   "narration": "Only one umbrella was left inside.",
+   "w0": 7,
+   "w1": 12,
+   "start": 2.392,
+   "end": 5.12,
+   "speech": [
+    [
+     2.612,
+     2.962
+    ],
+    [
+     2.975,
+     3.162
+    ],
+    [
+     3.175,
+     3.612
+    ],
+    [
+     3.625,
+     3.8
+    ],
+    [
+     3.812,
+     4.037
+    ],
+    [
+     4.05,
+     4.587
+    ]
+   ],
+   "speechBy": {
+    "narrator": [
+     [
+      2.612,
+      4.587
+     ]
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "bg": "bakery_int",
+   "time": "warm",
+   "shot": "closeup_left",
+   "actors": [
+    {
+     "who": "clara",
+     "x": 420,
+     "y": 1420,
+     "scale": 1,
+     "pose": "offer",
+     "expr": "warm",
+     "gaze": "right"
+    },
+    {
+     "who": "milo",
+     "x": 760,
+     "y": 1420,
+     "scale": 1,
+     "pose": "stand",
+     "face": "shocked",
+     "gaze": "left"
+    }
+   ],
+   "bubble": {
+    "who": "clara",
+    "text": "You take it!",
+    "time": 5.24,
+    "end": 7.64
+   },
+   "narration": "Here, you take it. I'll wait.",
+   "w0": 13,
+   "w1": 18,
+   "start": 5.12,
+   "end": 7.824,
+   "speech": [
+    [
+     5.34,
+     5.628
+    ],
+    [
+     6.003,
+     6.053
+    ],
+    [
+     6.065,
+     6.278
+    ],
+    [
+     6.29,
+     6.415
+    ],
+    [
+     6.778,
+     7.003
+    ],
+    [
+     7.015,
+     7.29
+    ]
+   ],
+   "speechBy": {
+    "clara": [
+     [
+      5.34,
+      7.29
+     ]
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "bg": "bakery_ext",
+   "time": "night",
+   "shot": "wide",
+   "v26": true,
+   "actors": [
+    {
+     "who": "clara",
+     "x": 420,
+     "y": 1380,
+     "scale": 1,
+     "pose": "wave",
+     "face": "warm",
+     "gaze": "right"
+    },
+    {
+     "who": "milo",
+     "x": 690,
+     "y": 1380,
+     "scale": 1,
+     "pose": "walk",
+     "face": "proud",
+     "gaze": "camera"
+    }
+   ],
+   "endCard": [
+    "Kindness is never",
+    "out of stock."
+   ],
+   "narration": "Kindness is never out of stock.",
+   "w0": 19,
+   "w1": 24,
+   "start": 7.824,
+   "end": 12.752,
+   "speech": [
+    [
+     8.044,
+     8.557
+    ],
+    [
+     8.619,
+     8.744
+    ],
+    [
+     8.757,
+     9.119
+    ],
+    [
+     9.132,
+     9.232
+    ],
+    [
+     9.244,
+     9.319
+    ],
+    [
+     9.332,
+     9.744
+    ]
+   ],
+   "speechBy": {
+    "narrator": [
+     [
+      8.044,
+      9.744
+     ]
+    ]
+   }
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 1.0,
+   "scene": 1,
+   "words": [
+    {
+     "t": "Rain",
+     "s": 0.1,
+     "e": 0.425
+    },
+    {
+     "t": "poured",
+     "s": 0.438,
+     "e": 0.713
+    },
+    {
+     "t": "down",
+     "s": 0.725,
+     "e": 0.95
+    },
+    {
+     "t": "on",
+     "s": 0.963,
+     "e": 1.038
+    }
+   ]
+  },
+  {
+   "start": 1.0,
+   "end": 1.983,
+   "scene": 1,
+   "words": [
+    {
+     "t": "the",
+     "s": 1.05,
+     "e": 1.137
+    },
+    {
+     "t": "little",
+     "s": 1.15,
+     "e": 1.363
+    },
+    {
+     "t": "bakery.",
+     "s": 1.375,
+     "e": 1.863
+    }
+   ]
+  },
+  {
+   "start": 2.562,
+   "end": 3.762,
+   "scene": 2,
+   "words": [
+    {
+     "t": "Only",
+     "s": 2.612,
+     "e": 2.962
+    },
+    {
+     "t": "one",
+     "s": 2.975,
+     "e": 3.162
+    },
+    {
+     "t": "umbrella",
+     "s": 3.175,
+     "e": 3.612
+    },
+    {
+     "t": "was",
+     "s": 3.625,
+     "e": 3.8
+    }
+   ]
+  },
+  {
+   "start": 3.762,
+   "end": 4.707,
+   "scene": 2,
+   "words": [
+    {
+     "t": "left",
+     "s": 3.812,
+     "e": 4.037
+    },
+    {
+     "t": "inside.",
+     "s": 4.05,
+     "e": 4.587
+    }
+   ]
+  },
+  {
+   "start": 5.29,
+   "end": 6.535,
+   "scene": 3,
+   "words": [
+    {
+     "t": "Here,",
+     "s": 5.34,
+     "e": 5.628
+    },
+    {
+     "t": "you",
+     "s": 6.003,
+     "e": 6.053
+    },
+    {
+     "t": "take",
+     "s": 6.065,
+     "e": 6.278
+    },
+    {
+     "t": "it.",
+     "s": 6.29,
+     "e": 6.415
+    }
+   ]
+  },
+  {
+   "start": 6.728,
+   "end": 7.41,
+   "scene": 3,
+   "words": [
+    {
+     "t": "I'll",
+     "s": 6.778,
+     "e": 7.003
+    },
+    {
+     "t": "wait.",
+     "s": 7.015,
+     "e": 7.29
+    }
+   ]
+  },
+  {
+   "start": 7.994,
+   "end": 9.194,
+   "scene": 4,
+   "words": [
+    {
+     "t": "Kindness",
+     "s": 8.044,
+     "e": 8.557
+    },
+    {
+     "t": "is",
+     "s": 8.619,
+     "e": 8.744
+    },
+    {
+     "t": "never",
+     "s": 8.757,
+     "e": 9.119
+    },
+    {
+     "t": "out",
+     "s": 9.132,
+     "e": 9.232
+    }
+   ]
+  },
+  {
+   "start": 9.194,
+   "end": 9.864,
+   "scene": 4,
+   "words": [
+    {
+     "t": "of",
+     "s": 9.244,
+     "e": 9.319
+    },
+    {
+     "t": "stock.",
+     "s": 9.332,
+     "e": 9.744
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "text": "Rain",
+   "start": 0.1,
+   "end": 0.425,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "poured",
+   "start": 0.438,
+   "end": 0.713,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "down",
+   "start": 0.725,
+   "end": 0.95,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "on",
+   "start": 0.963,
+   "end": 1.038,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "the",
+   "start": 1.05,
+   "end": 1.137,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "little",
+   "start": 1.15,
+   "end": 1.363,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "bakery.",
+   "start": 1.375,
+   "end": 1.863,
+   "line": "L01",
+   "speaker": "narrator"
+  },
+  {
+   "text": "Only",
+   "start": 2.612,
+   "end": 2.962,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "one",
+   "start": 2.975,
+   "end": 3.162,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "umbrella",
+   "start": 3.175,
+   "end": 3.612,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "was",
+   "start": 3.625,
+   "end": 3.8,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "left",
+   "start": 3.812,
+   "end": 4.037,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "inside.",
+   "start": 4.05,
+   "end": 4.587,
+   "line": "L02",
+   "speaker": "narrator"
+  },
+  {
+   "text": "Here,",
+   "start": 5.34,
+   "end": 5.628,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "you",
+   "start": 6.003,
+   "end": 6.053,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "take",
+   "start": 6.065,
+   "end": 6.278,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "it.",
+   "start": 6.29,
+   "end": 6.415,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "I'll",
+   "start": 6.778,
+   "end": 7.003,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "wait.",
+   "start": 7.015,
+   "end": 7.29,
+   "line": "L03",
+   "speaker": "clara"
+  },
+  {
+   "text": "Kindness",
+   "start": 8.044,
+   "end": 8.557,
+   "line": "L04",
+   "speaker": "narrator"
+  },
+  {
+   "text": "is",
+   "start": 8.619,
+   "end": 8.744,
+   "line": "L04",
+   "speaker": "narrator"
+  },
+  {
+   "text": "never",
+   "start": 8.757,
+   "end": 9.119,
+   "line": "L04",
+   "speaker": "narrator"
+  },
+  {
+   "text": "out",
+   "start": 9.132,
+   "end": 9.232,
+   "line": "L04",
+   "speaker": "narrator"
+  },
+  {
+   "text": "of",
+   "start": 9.244,
+   "end": 9.319,
+   "line": "L04",
+   "speaker": "narrator"
+  },
+  {
+   "text": "stock.",
+   "start": 9.332,
+   "end": 9.744,
+   "line": "L04",
+   "speaker": "narrator"
+  }
+ ],
+ "v26": true
+}

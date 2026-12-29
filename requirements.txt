@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+Pillow>=10.0
+# Optional: free neural voices (no API key, needs internet)
+edge-tts>=6.1

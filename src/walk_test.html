@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#f3efe6}</style></head><body>
+<svg id="s" width="1080" height="760" viewBox="0 0 1080 760" xmlns="http://www.w3.org/2000/svg"></svg>
+<script type="module">
+import { character } from "./characters.js";
+const g = [];
+const items = [
+  ["clara", 0.0], ["clara", 0.22], ["clara", 0.45], ["arthur", 0.0], ["arthur", 0.22],
+];
+items.forEach(([w, t], i) => g.push(character(w, { x: 120 + i * 210, y: 700, scale: 0.95, pose: "walk", t, walkPhase: t * 7, expr: "warm", blink: false })));
+document.getElementById("s").innerHTML = '<rect width="1080" height="760" fill="#f3efe6"/>' + g.join("");
+window.READY = true;
+</script></body></html>

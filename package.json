@@ -1,0 +1,24 @@
+{
+  "name": "cartoon-shorts-engine",
+  "version": "1.0.0",
+  "description": "Code-drawn flat-design cartoon shorts (9:16, 1080x1920) rendered with headless Chrome and ffmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cartoon-shorts": "bin/cartoon-shorts.mjs"
+  },
+  "scripts": {
+    "render": "node bin/cartoon-shorts.mjs render",
+    "demo": "node bin/cartoon-shorts.mjs demo",
+    "validate": "node bin/cartoon-shorts.mjs validate",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "lint": "node scripts/lint.mjs",
+    "privacy": "node scripts/privacy_scan.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

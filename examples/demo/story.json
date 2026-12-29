@@ -1,0 +1,75 @@
+{
+  "title": "The Last Umbrella",
+  "generic": true,
+  "v26": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "edgeVoice": "en-US-AndrewNeural",
+  "music": { "style": "bouncy", "tenseFrom": 2, "warmFrom": 3, "brightFrom": 4 },
+  "sfx": [
+    { "type": "whoosh", "scene": 2, "at": 0.05, "gain": 0.7 },
+    { "type": "chime", "scene": 4, "at": 0.2, "gain": 0.7 }
+  ],
+  "ambience": [
+    { "type": "rain", "from": 1, "to": 3, "gain": 0.8 }
+  ],
+  "lines": [
+    { "id": "L01", "speaker": "narrator", "scene": 1, "text": "Rain poured down on the little bakery." },
+    { "id": "L02", "speaker": "narrator", "scene": 2, "text": "Only one umbrella was left inside." },
+    { "id": "L03", "speaker": "clara", "scene": 3, "text": "Here, you take it. I'll wait." },
+    { "id": "L04", "speaker": "narrator", "scene": 4, "text": "Kindness is never out of stock." }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "bg": "bakery_ext",
+      "time": "dusk",
+      "timeShift": [0.2, 0.8],
+      "shot": "wide",
+      "rain": 0.8,
+      "titleCard": ["THE LAST", "UMBRELLA"],
+      "actors": [
+        { "who": "clara", "x": 400, "y": 1380, "scale": 1, "pose": "stand", "face": "worried", "gaze": "right" },
+        { "who": "milo", "x": 700, "y": 1380, "scale": 1, "pose": "stand", "face": "sad", "gaze": "left" }
+      ],
+      "narration": "Rain poured down on the little bakery."
+    },
+    {
+      "id": 2,
+      "bg": "bakery_int",
+      "time": "warm",
+      "shot": "medium",
+      "actors": [
+        { "who": "clara", "x": 380, "y": 1400, "scale": 1, "pose": "stand", "face": "neutral", "gaze": "right" },
+        { "who": "milo", "x": 700, "y": 1400, "scale": 1, "pose": "stand", "face": "worried", "gaze": "left" }
+      ],
+      "narration": "Only one umbrella was left inside."
+    },
+    {
+      "id": 3,
+      "bg": "bakery_int",
+      "time": "warm",
+      "shot": "closeup_left",
+      "actors": [
+        { "who": "clara", "x": 420, "y": 1420, "scale": 1, "pose": "offer", "expr": "warm", "gaze": "right" },
+        { "who": "milo", "x": 760, "y": 1420, "scale": 1, "pose": "stand", "face": "shocked", "gaze": "left" }
+      ],
+      "bubble": { "who": "clara", "text": "You take it!" },
+      "narration": "Here, you take it. I'll wait."
+    },
+    {
+      "id": 4,
+      "bg": "bakery_ext",
+      "time": "night",
+      "shot": "wide",
+      "v26": true,
+      "actors": [
+        { "who": "clara", "x": 420, "y": 1380, "scale": 1, "pose": "wave", "face": "warm", "gaze": "right" },
+        { "who": "milo", "x": 690, "y": 1380, "scale": 1, "pose": "walk", "face": "proud", "gaze": "camera" }
+      ],
+      "endCard": ["Kindness is never", "out of stock."],
+      "narration": "Kindness is never out of stock."
+    }
+  ]
+}

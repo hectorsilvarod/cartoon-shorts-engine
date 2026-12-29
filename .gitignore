@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+.env.*
+!.env.example
+voices.json
+
+# renders, frames, caches
+renders/
+output/
+frames/
+**/build/
+**/verify/
+**/output/
+examples/*/audio/
+examples/*/build/
+examples/*/output/
+*.mp4
+*.wav
+*.mp3
+!docs/**/*.png
+
+# OS
+.DS_Store
