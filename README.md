@@ -190,3 +190,7 @@ PRIVACY_DENY_FILE=/path/outside/repo/deny.txt npm run privacy   # also checks pr
 ## License
 
 [MIT](LICENSE)
+
+## Continuous integration
+
+A ready-made GitHub Actions workflow lives at `docs/ci-workflow.yml`. To enable it, copy it to `.github/workflows/ci.yml` and commit.
